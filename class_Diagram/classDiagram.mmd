@@ -1,0 +1,28 @@
+classDiagram
+
+class Dish {
+    +id : Integer <<PK>>
+    +name : String
+    +description : Text
+    +price : Decimal
+    +category : DishCategory
+    +available : Boolean
+    +imageUrl : String
+    +createdAt : DateTime
+    +updatedAt : DateTime
+}
+
+class DishCategory {
+    <<enumeration>>
+    BURGER
+    TACOS
+    PIZZA
+    SANDWICH
+    PANINI
+    SALAD
+    DRINK
+    DESSERT
+    OTHER
+}
+
+DishCategory <|-- DishMarkdown Preview Mermaid Support
